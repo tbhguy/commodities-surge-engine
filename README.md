@@ -1,2 +1,2 @@
 # commodities-surge-engine
-a compute engine for detecting commodity market volatility.
+The compute engine for tracking commodity market volatility.
